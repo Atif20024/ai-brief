@@ -23,6 +23,12 @@
    "kind": "weekly",
    "title": "AI Weekly — week of 2 Nov to 7 Nov 2026",
    "summary": "The week the harness mattered more than the model: a run of papers and an Anthropic engineering post showed that scaffolding, memory and context hygiene decide agent quality and cost, while OpenAI's 948 kernel exploits and your own dev tools (Postman, Claude Code) made agent security personal — all against a backdrop of open-weight drops (Kimi K3.1 Pro, Ripple-65B, ERNIE 5.5) and an Anthropic IPO getting cheaper by the day."
+  },
+  {
+   "date": "2026-11-15",
+   "kind": "weekly",
+   "title": "AI Weekly — week of 9 Nov to 14 Nov 2026",
+   "summary": "Claude Fable 5.2 took the #1 spot with cheaper tokens but the most expensive cost-per-task on record, Google answered with Gemini 4 Carbon, Hydrogen and a Decisions API, Thinking Machines actually shipped the Inkling 2 Small weights, Jensen Huang resigned from NVIDIA, and three post-mortems (Cursor, Microsoft's Lazarus, Epoch) made model and tool supply chains the practitioner's problem of the week."
   }
  ]
 }
