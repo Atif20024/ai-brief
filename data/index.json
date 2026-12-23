@@ -29,6 +29,12 @@
    "kind": "weekly",
    "title": "AI Weekly — week of 9 Nov to 14 Nov 2026",
    "summary": "Claude Fable 5.2 took the #1 spot with cheaper tokens but the most expensive cost-per-task on record, Google answered with Gemini 4 Carbon, Hydrogen and a Decisions API, Thinking Machines actually shipped the Inkling 2 Small weights, Jensen Huang resigned from NVIDIA, and three post-mortems (Cursor, Microsoft's Lazarus, Epoch) made model and tool supply chains the practitioner's problem of the week."
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "weekly",
+   "title": "AI Weekly — week of 15 Dec to 22 Dec 2026",
+   "summary": "Claude Opus 5.6 made near-frontier quality much cheaper, but the bigger story was access: Anthropic blocked pretraining work, OpenAI ended self-serve fine-tuning and the best cyber models went to vetted customers only, while Mistral and Meta shipped strong open weights."
   }
  ]
 }
