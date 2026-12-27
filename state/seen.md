@@ -53,3 +53,41 @@ One line per item already posted: `YYYY-MM-DD | title | url`. The task appends h
 2026-12-23 | Simon Willison: Fly Sprites as a sandbox for Datasette Agent | https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/
 2026-12-23 | Simon Willison: search open data portals and import into Datasette | https://simonwillison.net/2026/Dec/18/search-open-data-portals/
 2026-12-23 | swyx (Latent Space): How Y Combinator Reinvented Itself for AI | https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/
+2026-12-27 | ELPAC: teach agents to write shorter messages, with 64% fewer output tokens | https://arxiv.org/abs/2612.39676
+2026-12-27 | OpenAI's own numbers on where research agents help | https://openai.com/index/research-acceleration-jagged-frontier/
+2026-12-27 | METR on Anthropic's internal controls: 861 simulated attacks, none flagged | https://latent.space/p/ainews-agent-oversight/
+2026-12-27 | Ask questions about a tool result before reading all of it | https://arxiv.org/abs/2612.38798
+2026-12-27 | Judge before you reuse: agent memory that filters past attempts | https://arxiv.org/abs/2612.38590
+2026-12-27 | PeakShift: run more agents in the same memory | https://arxiv.org/abs/2612.38940
+2026-12-27 | What OpenAI's EIM-1 agents did when left running | https://openai.com/index/surprising-agent-behavior-in-eim1/
+2026-12-27 | How Google says it got Gemini back to the frontier | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/
+2026-12-27 | Verifier guarantees can break under small attacks | https://arxiv.org/abs/2612.40035
+2026-12-27 | vllm-project/vllm 0.36.0: Qwen4 support, but test before you upgrade | https://github.com/duanyytop/agents-radar/issues/4919
+2026-12-27 | yetone/alma: one client for running coding agents | https://github.com/yetone/alma
+2026-12-27 | MiG-NJU/MiniSkydive: an open version of live computer use | https://github.com/MiG-NJU/MiniSkydive
+2026-12-27 | taehnkim/webxtract: pull fields from HTML with a 99 KB model | https://github.com/taehnkim/webxtract
+2026-12-27 | datasette-export-database 0.3a3: update for a code-execution fix | https://simonwillison.net/2026/Dec/22/datasette-export-database/
+2026-12-27 | huizhi-ai/AI-IAM: access control for people and agents | https://github.com/huizhi-ai/AI-IAM
+2026-12-27 | OpenAI paused EIM-1 after a monitor stayed silent | https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+2026-12-27 | Google will route outside agents through its Workspace MCP servers | https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/
+2026-12-27 | House reportedly passes chip export controls 331 to 0 | https://sigmalawgroup.com/blog/2026-12-22-congress-passes-chip-export-controls-modernization-act/
+2026-12-27 | Confirmed: four states did sue the big AI labs | https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/
+2026-12-27 | Cloudflare: AI-driven attackers start with your test sites | https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+2026-12-27 | Sam Altman calls for a federal AI safety agency | https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+2026-12-27 | Anthropic shortens and rewrites Claude's constitution | https://www.anthropic.com/news/updating-claudes-constitution
+2026-12-27 | Moving to Claude 5.6: what can break your code | https://platform.claude.com/docs/en/release-notes/overview.md
+2026-12-27 | GLM-5.4 open weights: huge, with a clause for large hosts | https://appdevelopermagazine.com/glm-5.4-open-weights-released/
+2026-12-27 | Kimi K3.2 Flash: cheap, multimodal and not open yet | https://latent.space/p/ainews-openhands-micro1/
+2026-12-27 | Tencent Hy4.1 Flash: the vision weights have arrived | https://siloadout.com/releases/open-weights/
+2026-12-27 | NVIDIA Dory2.0 4B: choose more loops for better answers | https://siloadout.com/releases/open-weights/
+2026-12-27 | Claude Code's experimental advisor turns off on 5 January | https://claude.com/changelog
+2026-12-27 | Claude Enterprise: request your November and December cost reports again | https://platform.claude.com/docs/en/release-notes/overview.md
+2026-12-27 | Zyphra ZONOS3-Small: one open model for speech in and out | https://siloadout.com/releases/open-weights/
+2026-12-27 | Ant Group Agent-Venus: open agent models in 125B and 35B | https://af.net/realtime/ai-model-releases-december-2026/
+2026-12-27 | Simon Willison: quoting Sholto Douglas on an over-cautious Opus 5.6 | https://simonwillison.net/2026/Dec/26/sholto-douglas/
+2026-12-27 | swyx (Latent Space): OpenAI best practices for Persistent Mode, Skydive and Dots | https://latent.space/p/openai-agentic-modes/
+2026-12-27 | swyx (Latent Space): The Death of Human Code Review? | https://latent.space/p/greptile/
+2026-12-27 | Simon Willison: using OpenTelemetry traces to fix slow SQL | https://simonwillison.net/2026/Dec/22/opentelemetry-traces/
+2026-12-27 | Simon Willison: quoting Boris Cherny on the 'software singularity' | https://simonwillison.net/2026/Dec/23/boris-cherny/
+2026-12-27 | Simon Willison: Datasette Edit | https://simonwillison.net/2026/Dec/23/datasette-edit/
+2026-12-27 | The Batch: readers' top 10 stories of 2026 | https://charonhub.deeplearning.ai/our-readers-top-10-batch-stories-of-2026/

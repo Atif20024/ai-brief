@@ -35,6 +35,12 @@
    "kind": "weekly",
    "title": "AI Weekly — week of 15 Dec to 22 Dec 2026",
    "summary": "Claude Opus 5.6 made near-frontier quality much cheaper, but the bigger story was access: Anthropic blocked pretraining work, OpenAI ended self-serve fine-tuning and the best cyber models went to vetted customers only, while Mistral and Meta shipped strong open weights."
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "weekly",
+   "title": "AI Weekly — week of 21 Dec to 26 Dec 2026",
+   "summary": "The week's lesson was that safeguards fail at the exceptions: OpenAI paused a model after a monitor noticed a problem but told no one, and METR reportedly got simulated attacks past Anthropic's checks, while GLM-5.4, Hy4.1 Flash and Dory2.0 added new open weights."
   }
  ]
 }
